@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>For You Only</title>
+
+    <style>
+      body {
+        /* width: 100vw; */
+        height: 500px;
+        display: flex;
+        background: url("image/red-rose-bouquet-on-table.jpg") center/ cover
+          no-repeat fixed;
+        align-items: center;
+        justify-content: center;
+        font: 1em/1.618 Inter, sans-serif;
+      }
+
+      h2 {
+        color: #e2d4c0;
+        font-weight: 500%;
+      }
+
+      h2:hover {
+        background-color: #c1121f;
+        box-shadow: 0 0 10px 10px;
+        border-radius: 20px;
+        backdrop-filter: blur(15px);
+      }
+
+      form {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        max-width: 500px;
+        height: 200px;
+        padding: 35px;
+        font-family: cursive;
+        font-size: 15px;
+        color: #f1efef;
+        border: 2px solid rgb(255, 255, 255);
+        border-radius: 20px;
+        background-color: rgb(176 176 172 / 30%);
+        box-shadow: 0 0 10px 10px;
+
+        backdrop-filter: blur(10px);
+      }
+
+      .Answer {
+        display: flex;
+        margin-top: 10px;
+      }
+
+      .Answer {
+        position: relative;
+        height: 200px;
+      }
+
+      #button1 {
+        position: absolute;
+        transition: 0.2s;
+      }
+
+      .Answer {
+        margin: 10px;
+        padding: 15px 30px;
+        text-align: center;
+        text-transform: uppercase;
+        transition: 0.5s;
+        background-size: 200% auto;
+        color: white;
+        border-radius: 10px;
+        display: block;
+        border: 0px;
+        font-weight: 700;
+        box-shadow: 0px 0px 14px -7px #e2d4c0;
+        background-image: linear-gradient(
+          45deg,
+          #ff512f 0%,
+          #f09819 51%,
+          #ff512f 100%
+        );
+        /* cursor: pointer; */
+        user-select: none;
+        -webkit-user-select: none;
+        touch-action: manipulation;
+      }
+
+      .Answer:hover {
+        background-position: right center;
+        /* change the direction of the change here */
+        color: #fff;
+        text-decoration: none;
+      }
+
+      .Answer:active {
+        transform: scale(0.95);
+      }
+
+      a {
+        padding: 10px 20px;
+        margin: 0 10px;
+        font-size: 16px;
+        cursor: pointer;
+        border-radius: 20px;
+        border: none;
+        width: 100px;
+      }
+
+      button {
+        cursor: pointer;
+        transition: all 0.5s ease;
+        color: #fff;
+        border: 3px solid pink;
+        font-family: "Montserrat", sans-serif;
+        text-transform: uppercase;
+        text-align: center;
+        line-height: 1;
+        font-size: 12px;
+        background-color: red;
+        padding: 8px 20px;
+        margin: 5px;
+        outline: none;
+        border-radius: 10px;
+      }
+
+      button:hover {
+        background-color: rgb(254, 254, 0);
+        color: red;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <form action="new_index.html">
+        <h2>💖Will You Be My BestFriend?💖</h2>
+        <h3>Say Yes?</h3>
+        <div class="Answer">
+          <button>Yes</button>
+          <button id="button1">No</button>
+        </div>
+      </form>
+    </div>
+    <script>
+      const noBtn = document.getElementById("button1");
+
+      noBtn.addEventListener("mouseover", () => {
+        const x = Math.random() * 300;
+        const y = Math.random() * 150;
+
+        noBtn.style.left = x + "px";
+        noBtn.style.top = y + "px";
+      });
+    </script>
+
+    <script>
+      document
+        .getElementById("button1")
+        .addEventListener("mouseover", function () {
+          this.textContent = "YES";
+        });
+      document
+        .getElementById("button1")
+        .addEventListener("mouseout", function () {
+          this.textContent = "NO";
+        });
+
+      // const yesButton = document.getElementById('#btn1');
+      // const noButton = document.getElementById('#btn2');
+      // const cta = document.querySelector(".Answer");
+
+      // noButton.addEventListener('mouseenter', () => {
+      // const yesIndex = Array.from(cta.children).indexOf(yesButton);
+      // const noIndex = Array.from(cta.children).indexOf(noButton);
+
+      //     if (yesIndex < noIndex) {
+      //         cta.insertBefore(noButton, yesButton);
+      //     } else {
+      //         cta.insertBefore(yesButton, noButton);
+      //     }
+      // })
+
+      //     const yesButton = document.getElementById('.button2');
+      //     const noButton = document.getElementById('.button1');
+      //     document.addEventListener("mouseover", function () {
+      //     const yesIndex = Array.from(cta.children).indexOf(yesButton);
+      //     const noIndex = Array.from(cta.children).indexOf(noButton);
+      //     if (yesIndex < noIndex) {
+      //             cta.insertBefore(noButton, yesButton);
+      //         } else {
+      //             cta.insertBefore(yesButton, noButton);
+      //         }
+      //     })
+      //
+    </script>
+  </body>
+</html>
